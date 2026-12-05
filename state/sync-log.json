@@ -1,5 +1,11 @@
 [
   {
+    "at": "2026-12-05T06:54:01Z",
+    "id": "org.provenance-emu.provenance",
+    "action": "error",
+    "message": "no release asset matches \"*.ipa\" (have: PPSSPPEngine.xcframework.zip, PPSSPPEngine.xcframework.zip.sha256)"
+  },
+  {
     "at": "2026-12-04T20:31:54Z",
     "id": "org.provenance-emu.provenance",
     "action": "error",
